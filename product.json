@@ -1,4 +1,12 @@
 {
+	"appCenter": {
+		"win32-x64": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b",
+		"win32-arm64": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b",
+		"darwin": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b",
+		"darwin-arm64": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b",
+		"darwin-universal": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b",
+		"linux-x64": "https://o4512556870402048.ingest.us.sentry.io/api/4512556993347584/minidump/?sentry_key=0e3b3006ae5afd9bcbc55ab5ab10cb4b"
+	},
 	"nameShort": "Code - OSS",
 	"nameLong": "Code - OSS",
 	"applicationName": "code-oss",
